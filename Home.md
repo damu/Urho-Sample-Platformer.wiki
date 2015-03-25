@@ -66,11 +66,11 @@ Anime Girls:
 
 ## Suggestion -
 I would suggest these characters as they are low poly and it'll be much easier to animate + export to the game engine;
-http://www.blendswap.com/blends/view/67466 (chibis - the main characters have to be chibis!!)
-http://www.blendswap.com/blends/view/76592
-http://www.blendswap.com/blends/view/77792
-http://www.blendswap.com/blends/view/66319
-http://www.blendswap.com/blends/view/73418 (dragon) 
+* http://www.blendswap.com/blends/view/67466 (chibis - the main characters have to be chibis!!)
+* http://www.blendswap.com/blends/view/76592
+* http://www.blendswap.com/blends/view/77792
+* http://www.blendswap.com/blends/view/66319
+* http://www.blendswap.com/blends/view/73418 (dragon) 
 
 As for environment, we can come out with simple block for prototyping first. This would make it much easier later on to model the actual buildings/platforms once we have the right game mechanics. Plus, we can customize the blocks to suit the color and theme of the game instead of modifying existing models.
 
