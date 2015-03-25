@@ -1,16 +1,16 @@
 # Welcome to the Urho Sample Platformer wiki!
 ## Ideas
 
-I always wanted to do a 3D one with speedrunning in mind. Mario 64 is the first 3D Mario and so nice because its the most open world mario and one can do so many acrobatic tricks to shorten routes. The order of everything can be quite freely choosen and is not so pre-determind as in later Mario games.
-Speedrun: https://www.youtube.com/watch?v=5qM278YSN2s
-3 person race: https://youtu.be/jeoRWpArHWg?t=9m00s
-One of the key mechanics is speed gathering: the player can gain very high speed by falling or sliding down slopes and use that to run much faster and make longer jumps.
-One of my ideas is to use the Urho editor (still haven't used it) to create the levels and place certain targets that need to be collected. The order (in which to collect the targets) should be more or less free and the time needed should be displayed at the end to make it "race-ish". Though chaining levels or make level switches possible with things in the levels would also be nice to make campaigns possible (like Mario 64 with the castle as the hub world to enter the real levels). Using Lua to allow scripting the levels or modding the whole game could also be interesting. We could also play around with the gravity as they are doing with Super Mario Galaxy (when speedrunning that game, they use the small planets to make slingshot-maneuvers to shorten the levels). I really love such tricks / using the game mechanics in weird ways.
+I always wanted to do a 3D one with speedrunning in mind. Mario 64 is the first 3D Mario and so nice because its the most open world mario and one can do so many acrobatic tricks to shorten routes. The order of everything can be quite freely choosen and is not so pre-determind as in later Mario games.\
+Speedrun: https://www.youtube.com/watch?v=5qM278YSN2s\
+3 person race: https://youtu.be/jeoRWpArHWg?t=9m00s\
+One of the key mechanics is speed gathering: the player can gain very high speed by falling or sliding down slopes and use that to run much faster and make longer jumps.\
+One of my ideas is to use the Urho editor (still haven't used it) to create the levels and place certain targets that need to be collected. The order (in which to collect the targets) should be more or less free and the time needed should be displayed at the end to make it "race-ish". Though chaining levels or make level switches possible with things in the levels would also be nice to make campaigns possible (like Mario 64 with the castle as the hub world to enter the real levels). Using Lua to allow scripting the levels or modding the whole game could also be interesting. We could also play around with the gravity as they are doing with Super Mario Galaxy (when speedrunning that game, they use the small planets to make slingshot-maneuvers to shorten the levels). I really love such tricks / using the game mechanics in weird ways.\
+\
+I searched on blendswap for models we could use. i haven't downloaded any yet so many may be unsuited on a closer look. I used the character category and basically filtered everything Minecraft or MLP related out and picked the mostly finished ones. (So many anime girls...)\
+We should take something more cartoonish to have it easier and not fall into the Uncanny Valley (http://en.wikipedia.org/wiki/Uncanny_valley)\
 
-I searched on blendswap for models we could use. i haven't downloaded any yet so many may be unsuited on a closer look. I used the character category and basically filtered everything Minecraft or MLP related out and picked the mostly finished ones. (So many anime girls...)
-We should take something more cartoonish to have it easier and not fall into the Uncanny Valley (http://en.wikipedia.org/wiki/Uncanny_valley)
-
-Possible Player Characters:
+### Possible Player Characters:
 http://www.blendswap.com/blends/view/73788 Pirate Girl
 http://www.blendswap.com/blends/view/67466 Chibis! The Hats remind me of Mario Bros 3 & Co. with the suits with special abilities
 http://www.blendswap.com/blends/view/76592 Robot
@@ -34,7 +34,7 @@ http://www.blendswap.com/blends/view/66319 Sci-Fi
 http://www.blendswap.com/blends/view/68132
 http://www.blendswap.com/blends/view/70030
 
-Resource Models (where we could look for animations or materials like hair):
+### Resource Models (where we could look for animations or materials like hair):
 http://www.blendswap.com/blends/view/4861
 http://www.blendswap.com/blends/view/15077 run cycle
 http://www.blendswap.com/blends/view/4934 ugly face but nice hair
@@ -53,7 +53,7 @@ http://www.blendswap.com/blends/view/68325 grass
 http://www.blendswap.com/blends/view/68345 tree
 http://www.blendswap.com/blends/view/17884 Maid with possible good animations/expressions
 
-Monsters/Animals:
+### Monsters/Animals:
 http://www.blendswap.com/blends/view/73418
 http://www.blendswap.com/blends/view/77356
 http://www.blendswap.com/blends/view/67196
