@@ -1,7 +1,7 @@
 # Welcome to the Urho Sample Platformer wiki!
 
 [TODO](todo)
-
+[Story/Setting](setting)
 ## Ideas
 
 I always wanted to do a 3D one with speedrunning in mind. Mario 64 is the first 3D Mario and so nice because its the most open world mario and one can do so many acrobatic tricks to shorten routes. The order of everything can be quite freely choosen and is not so pre-determind as in later Mario games.  
