@@ -4,7 +4,7 @@
 
 ### Running
 
-Running is simply done by moving with the AWSD-Keys. The speed is increased until a certain running speed is reached, when the speed can no longer be increased but the running direction can be influenced.  
+Running is simply done by moving with the AWSD-Keys. The speed is increased until a certain running speed is reached, then the speed can no longer be increased but the running direction can be influenced.  
 Is is (or should be) possible to reach higher speed by other means and use the running keys to influence the direction or slow down.
 
 ### Walljump
