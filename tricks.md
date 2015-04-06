@@ -28,7 +28,7 @@ But when being on a slope, the surface direction points upwards and sideways and
 
 ## Possible Future Tricks
 
-### Sideway Jumps
+### Sideway Jumps / Side Somersault
 
 In "Super Mario 64" it is possible to make a diagonal jump (upwards und sideways) by abruptly changing the running direction and jumping. This jump is higher as a simple jump and does also abruptly change the player speed into a different direction.  
 This is often combined with a wall jump (medium difficult jump combination) to get quite high and allows to make shortcuts (alternaate shorter routes through the level).
@@ -37,12 +37,20 @@ This is often combined with a wall jump (medium difficult jump combination) to g
 
 An most/all 3D Mario games it's possible to make higher and longer jumps when landing after a jump and immidiatly jumping again. This is quite interesting as it is a jump combination and needs to be planed. The second/third jump needs to be in a certain distance and angle to work, or when being above a certain speed (not sure how they implemented it but the second is easier for us). 
 
+### Jump Extender
+
+In many games something can be done to make a jump longer, often anywhere in a jump.  
+In Mario 64 it is called a slide attack (in air) and is done by pressing the attack button while jumping. Can be combined with some jumps like the side somersault or the triple jump to increase the jump length and also change the falling speed and the flight curve.  
+In the "New Super Mario Bros." games on the Wii it is done by shaking the WiiMote which lets the player spin and makes the jump also slightly longer and reduces the falling speed.  
+The Yoshi Flutter(?) in the Yoshi Island series can also be used to extend the jump (and also moves the player upwards like one meter).  
+In other games it can be some kind of gliding or hovering and sometimes goes towards a flying (downwards) movement.
+
 ## Other Common Tricks
 
 ### Longjump
 
 In "Super Mario 64" there is also a long jump done by running, ducking and then jumping. This jump is mostly adding a forward force and is not very high.  
-I'm not sure if this jump should be added. It's not used that often by more experienced player and a tripple jump is longer, especially when extending it with the attack/grab thing.
+I'm not sure if this jump should be added. It's not used that often by more experienced player and a tripple jump has a greater distance, especially when extending it with the slide attack.
 
 ### Double Jump in Air
 
@@ -54,3 +62,8 @@ Such a jump could be enabled when having some special equipment but I think it's
 In most Mario/Wario/Yoshi games a gound stomp can be done by pressing the down or duck button when being in the air. This is used in Mario 64 to hover (for around one second) or to abruptly end a jump and go straight downwards. In some games this jumps does a shockwave when hitting the ground that stuns enemies and it can also often break blocks below the player.  
 The hovering and jump stopping feels a bit like cheating and makes some enemies super easy like the ghosts in Mario 64. I don't really like it.  
 Breaking blocks below the player is nice though. In "The Legend of Zelda: Link's Adventure" (Zelda 2) a similiar move is possible where link helds his sword downwards to cut enemies from above. 
+
+### Jump during falling
+
+In the "Donkey Kong Country" Series the player could jump after making a running attack while falling at the same time (run, attack, fall down a ledge, the attack (often spinning) continues, jump is possible). This enabled the player to make a V motion in the air and could be used to collect stuff below surface level or go around enemies by diving below them.  
+I never saw this move in a 3D game and I think it would be difficulut when not seing the scene from the side. Also it is often frame-perfect and even hard for experienced speed runners (saw a world record holder failing several times).
