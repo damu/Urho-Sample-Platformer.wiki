@@ -26,6 +26,14 @@ This could also be chained.
 Walljumps work by adding partly a force that goes always upwards and a force that goes in the direction (normal) of the nearest surface. So at a wall that means in the direction away from the wall. When at the ground, both forces go (more or less) upwards.  
 But when being on a slope, the surface direction points upwards and sideways and can be used to get over the run speed limit by making slope jumps. -> Speed Gathering
 
+### The Ground-Speed-Near-Wall-"Bug"
+
+The player should be able to accelerate fast when being on the ground and also to adjust his position/movement when being in the air (as like every game is doing it). The movement forces are currently 0.2 times as strong in the air as they are on the ground, I think many games use a factor like 0.5.  
+To make wall jumps possible the first implementation used one big raycast to hit walls and the ground. There are now two raycasts but the full force is still apllied when being next to a wall instead of the weaker air movement. This means the movement direction can be greatly changed when next to a wall.  
+This could me used for some tricks, but I haven't tested it enough yet. It could be used to navigate around a column (while falling) and making a wall jump from the other side of the column.  
+  
+Some games like the "Prince of Persia" series have a Wall Runnung feature. This Ground Speed Bug and also the Walljumps in Flat Angle are a bit similiar.
+
 ## Possible Future Tricks
 
 ### Sideway Jumps / Side Somersault
