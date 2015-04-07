@@ -1,8 +1,13 @@
 # Welcome to the Urho Sample Platformer wiki!
 
+## Links
+
 [Tricks](tricks)  
 [TODO](todo)  
 [Story/Setting](setting)  
+
+Super Mario 64 Manual: http://s3.amazonaws.com/szmanuals/b3a3fbf02b2af80bcae8c46335703a37 (one of the first 3D platformer and still one of the most played, also still one of the biggest games in the speedrunning scene)
+
 ## Ideas
 
 I always wanted to do a 3D one with speedrunning in mind. Mario 64 is the first 3D Mario and so nice because its the most open world mario and one can do so many acrobatic tricks to shorten routes. The order of everything can be quite freely choosen and is not so pre-determind as in later Mario games.  
