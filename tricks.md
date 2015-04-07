@@ -34,12 +34,14 @@ This could be used for some tricks, but I haven't tested it enough yet. It could
   
 Some games like the "Prince of Persia" series have a Wall Runnung feature. This Ground Speed Bug and also the Walljumps in Flat Angle are a bit similiar.
 
-## Possible Future Tricks
-
 ### Sideway Jumps / Side Somersault
 
 In "Super Mario 64" it is possible to make a diagonal jump (upwards und sideways) by abruptly changing the running direction and jumping. This jump is higher as a simple jump and does also abruptly change the player speed into a different direction.  
-This is often combined with a wall jump (medium difficult jump combination) to get quite high and allows to make shortcuts (alternaate shorter routes through the level).
+This is often combined with a wall jump (medium difficult jump combination) to get quite high and allows to make shortcuts (alternaate shorter routes through the level).  
+  
+This is now also available in USP. The jump forces are 30% higher when jumping after starting to move in the opposite direction but still moving in the original direction.
+
+## Possible Future Tricks
 
 ### Double/Triple Jump on Ground
 
