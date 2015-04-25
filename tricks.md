@@ -7,6 +7,8 @@
 Running is simply done by moving with the AWSD-Keys. The speed is increased until a certain running speed is reached, then the speed can no longer be increased but the running direction can be influenced.  
 Is is (or should be) possible to reach higher speed by other means and use the running keys to influence the direction or slow down.
 
+The ground friction is lowered when the player is running. This means much more sliding. When running down (steep) slopes the gravity is partly transformed into a higher running speed (over the normal limit). This higher speed does logically also increase the jumping distance.
+
 ### Sideway Jumps / Side Somersault
 
 In "Super Mario 64" it is possible to make a diagonal jump (upwards and sideways) by abruptly changing the running direction and jumping. This jump is higher as a simple jump and does also abruptly change the player speed into a different direction.  
@@ -40,7 +42,7 @@ The player should be able to accelerate fast when being on the ground and also t
 To make wall jumps possible the first implementation used one big raycast to hit walls and the ground. There are now two raycasts but the full force is still apllied when being next to a wall instead of the weaker air movement. This means the movement direction can be greatly changed when next to a wall.  
 This could be used for some tricks, but I haven't tested it enough yet. It could be used to navigate around a column (while falling) and making a wall jump from the other side of the column.  
   
-Some games like the "Prince of Persia" series have a Wall Running feature. This Ground Speed Bug and also the Walljumps in Flat Angle are a bit similiar.
+Some games like the "Prince of Persia" series have a Wall Running feature. This Ground Speed Bug and also the Walljumps in Flat Angle are a bit similiar.  
 
 ## Possible Future Tricks
 
@@ -54,7 +56,7 @@ In many games something can be done to make a jump longer, often anywhere in a j
 In Mario 64 it is called a slide attack (in air) and is done by pressing the attack button while jumping. Can be combined with some jumps like the side somersault or the triple jump to increase the jump length and also change the falling speed and the flight curve.  
 In the "New Super Mario Bros." games on the Wii it is done by shaking the WiiMote which lets the player spin and makes the jump also slightly longer and reduces the falling speed.  
 The Yoshi Flutter(?) in the Yoshi Island series can also be used to extend the jump (and also moves the player upwards like one meter).  
-In other games it can be some kind of gliding or hovering and sometimes goes towards a flying (downwards) movement.
+In other games it can be some kind of gliding or hovering and sometimes goes towards a flying (downwards) movement.  
 
 ## Other Common Tricks
 
