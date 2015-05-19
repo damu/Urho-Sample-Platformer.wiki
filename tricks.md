@@ -2,6 +2,13 @@
 
 ## Currently Available
 
+### Camera Control
+
+The first person camera mode (toggle with V) was just a test and not really planned. But it worked surprisingly well after just some minor changes (like making the player collider bigger so the camera is not pushed into things) so I kept it in. It's especially useful in narrow spaces.
+
+The player rotation works differently in first person mode: the player model is always rotated to where the camera looks.  
+Also in contrast to most games, the player model is still visible in first person view. You can see the feet and arms when looking down. Though the head is normally hidden, to avoid clipping. I positioned the camera slightly in front of the head to avoid that and have less work.
+
 ### Running
 
 Running is simply done by moving with the AWSD-Keys. The speed is increased until a certain running speed is reached, then the speed can no longer be increased but the running direction can be influenced.  
