@@ -22,6 +22,15 @@ One of my ideas was to use the Urho editor to create the levels and place certai
 As for the graphic style: it should be more cartoon-ish to have it easier to do and not fall into the Uncanny Valley (http://en.wikipedia.org/wiki/Uncanny_valley).  
 The terrain and other static level geometry is using a 3D realtime generated material by using Simplex Noise. This is more hardware hungry as I had hoped and would make realistic material even more difficult.
 
+## Controls
+
+Movement: A W S D
+Jump: Space
+Toggle first/third person camera: V
+Spawn a torch (for testing purposes): L
+
+The first person camera was just a test and not really planned. But it worked surprisingly well after just some minor changes (like making the player collider bigger so the camera is not pushed into things) so I kept it in. It's especially useful in narrow spaces.
+
 ## Technical Details
 
 The source code has many comments which explain those things where they are done in greater detail.
