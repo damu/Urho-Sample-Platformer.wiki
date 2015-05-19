@@ -3,6 +3,7 @@
 ## Current Issues
 
 * Sometimes the player speed is abruptly reduced or changed into a random direction when hitting the ground after a jump.
+* the player robot has thrusters and thruster particle effects. They should be enabled when controlling the player in air but I never got the formula right to enable the logically right thrusters.
 * shadows look bad http://urho3d.prophpbb.com/post6076.html
 * the level terrain shader has sometimes weird normals
 * the framerate can get quite low when there are multiple lights
