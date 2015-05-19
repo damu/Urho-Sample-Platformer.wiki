@@ -10,7 +10,7 @@
 ## Minimum
 For a typical but simple platformer.
 
-* death
+### death
 
 When the player is below all boundary boxes of static level meshes, he should die and a death menu should appear.
 Game state "death" (similar to pause):
@@ -19,21 +19,21 @@ Game state "death" (similar to pause):
 * quit game
 There could also be other death reasons like smashed by rocks, drop damage or fallen into lava/acid.
 
-* enemies
+### enemies
 
 They could jump towards the player at a certain distance. Had that in a previous platformer and that made those enemies quite interesting and hard, and simple.
 
-* fight
+### fight
 
 Just jump on the head for the beginning. Most platformers do also have direct attacks, that could be added later or not at all or as an equipable ability.
 
-* level list
+### level list
 
 A simple GUI list were one can choose a level. The personal best times could be displayed next to them.
 Lists .xml files found in a "/maps" folder in a list view (http://urho3d.github.io/documentation/1.32/class_urho3_d_1_1_list_view.html).
 Gives the picked filename to the playing game state.
 
-* simple in-game level editor
+### simple in-game level editor
 
 To create and edit levels for the level list.
 - load and move static level geometry (like the level_1.mdl)
@@ -65,28 +65,28 @@ Editor:
 
 ## More
 
-* equipables
+### equipables
 
 Many platformers do have some kind of player character transformations like Fire Mario or Flying Mario. I'm thinking about being able to collect several different abilities in different slots. Like a boot/leg-slot where one can equip a faster running ability, rocket boots for greater jumping height or magnetic boots for certain surfaces. Or a head slot for spinning hair for gliding or a gas mask. Or a vest slot for sustaining great heat or electric shocks (or rubber boots?) or a power vest for great punching power that enables direct attacks (certain enemies could be immune against jumping on).  
 Those slots can be used to combine collected abilities. This could be necessary to reach certain goals or make it faster.
 
-* ...
+### ...
 
 ## Even More
 
-* level scripting
+### level scripting
 
 Script events and other stuff in levels via LUA or something.
 
-* modability
+### modability
 
 Mod the whole game.
 
-* Ghost Mode
+### Ghost Mode
 
 Watch replays of levels by a ghost player following the path some other player took. One could also compete against a ghost like in Mario Kart.
 
-* in-game community
+### in-game community
 
 Inspired by http://xmoto.tuxfamily.org/.
 They have an in-game "browser" to download community made levels and level packs and view replays of record holders and upload own races.
