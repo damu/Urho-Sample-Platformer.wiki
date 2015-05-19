@@ -24,10 +24,10 @@ The terrain and other static level geometry is using a 3D realtime generated mat
 
 ## Controls
 
-Movement: A W S D
-Jump: Space
-Toggle first/third person camera: V
-Spawn a torch (for testing purposes): L
+Movement: A W S D  
+Jump: Space  
+Toggle first/third person camera: V  
+Spawn a torch (for testing purposes): L  
 
 The first person camera was just a test and not really planned. But it worked surprisingly well after just some minor changes (like making the player collider bigger so the camera is not pushed into things) so I kept it in. It's especially useful in narrow spaces.
 
