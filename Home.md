@@ -5,7 +5,7 @@ This wiki explains a lot of the game mechanics and ideas behind the Urho Sample 
 ### Links
 
 [Tricks](tricks)  
-[Highscores](highscores)
+[Highscores](highscores)  
 [TODO and Possible Things to Add](todo-and-possible-things-to-add)  
 [Story/Setting](setting)  
 USP on the Urho3D wiki: http://urho3d.wikia.com/wiki/USP_-_Urho_Sample_Platformer
