@@ -6,7 +6,7 @@ If you beat any highscores listed here, send me a message with a link to video p
 
 ### Flag collection
 
-**Level 1: 74.5266s by gawag** (video upload follows later)  
+**Level 1: 74.5266s by gawag** <https://youtu.be/X5OWgKtBzUI>  
 Comment to current highscore: I wasted like a second by making a thinking pause. Could also be more optimized.
 
 I think the level is beatable in around 70s.  
