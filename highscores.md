@@ -12,7 +12,7 @@ Comment to current highscore: I wasted like a second by making a thinking pause.
 I think the level is beatable in around 70s.  
 The purple mushroom-thingies are making this level hard to play fast.
 
-**Level 2: 115.323s by gawag** (video upload follows later)  
+**Level 2: 115.323s by gawag** <https://youtu.be/U5Lfdjk-_go> 
 Comment to current highscore: Tried a new route which is much safer and beat my old record by 11 seconds. Just relative minor falls in this run.
 
 I guess 110s would be a real good time.  
