@@ -17,3 +17,8 @@ Comment to current highscore: Tried a new route which is much safer and beat my 
 
 I guess 110s would be a real good time.  
 This level is much harder as the first. Many opportunities to fall down and loose a lot of time.
+
+**Level 3: 73.3359s by gawag** <https://youtu.be/6BmD0r6Mb0Q>  
+Comment to current highscore: This map is really disorienting and hard to optimize. Best run of several dozen but still with many smaller flaws.  
+
+65s could be a good time, even 60s may be possible. The currently hardest level, even seen from a non-speedrun side as one can easily fall to his death.
