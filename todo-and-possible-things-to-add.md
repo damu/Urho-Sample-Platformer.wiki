@@ -32,25 +32,25 @@ Just jump on the head for the beginning. Most platformers do also have direct at
 ### level list
 
 A simple GUI list were one can choose a level. The personal best times could be displayed next to them.
-Lists .xml files found in a "/maps" folder in a list view (http://urho3d.github.io/documentation/1.32/class_urho3_d_1_1_list_view.html).
+Lists .xml files found in a "/maps" folder in a list view (http://urho3d.github.io/documentation/1.32/class_urho3_d_1_1_list_view.html).  
 Gives the picked filename to the playing game state.
 
 ### simple in-game level editor
 
 To create and edit levels for the level list.
-- load and move static level geometry (like the level_1.mdl)
-- place the player start point
-- place flags
-- place torches
+* load and move static level geometry (like the level_1.mdl)
+* place the player start point
+* place flags
+* place torches
 
-The format could be XML based (or maybe the Urho integrated scene loading/saving could be used):
-`<xml>`
-`  <static_model name="models/level_1.mdl" />`
-`  <player pos_x="1" pos_y="2" pos_z="3" />`
-`  <flag pos_x="42" pos_y="12.34" pos_z="34.56" />`
-`  <flag pos_x="12" pos_y="34" pos_z="56" />`
-`  <torch pos_x="98" pos_y="76" pos_z="54" />`
-`</xml>`
+The format could be XML based (or maybe the Urho integrated scene loading/saving could be used):  
+`<xml>`  
+`  <static_model name="models/level_1.mdl" />`  
+`  <player pos_x="1" pos_y="2" pos_z="3" />`  
+`  <flag pos_x="42" pos_y="12.34" pos_z="34.56" />`  
+`  <flag pos_x="12" pos_y="34" pos_z="56" />`  
+`  <torch pos_x="98" pos_y="76" pos_z="54" />`  
+`</xml>`  
 
 It may be better to write an own in-game editor instead of using the Urho editor because that one is hard to use for a non-developers.
 
@@ -90,5 +90,5 @@ Watch replays of levels by a ghost player following the path some other player t
 
 ### in-game community
 
-Inspired by http://xmoto.tuxfamily.org/.
+Inspired by http://xmoto.tuxfamily.org/.  
 They have an in-game "browser" to download community made levels and level packs and view replays of record holders and upload own races.
